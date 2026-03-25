@@ -4,7 +4,7 @@ int main()
 {
 
      int age=10;//定义年龄
- 
+    int yyy=90;//测试代码 
    int height=72;
    
      int Age=10;//定义年龄
